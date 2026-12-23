@@ -1,0 +1,50 @@
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39601 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes=
+Picked up _JAVA_OPTIONS: -XX:+UnlockDiagnosticVMOptions -XX:DisableIntrinsic=_base64_encodeBlock,_base64_decodeBlock
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=39601 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes=
+Picked up _JAVA_OPTIONS: -XX:+UnlockDiagnosticVMOptions -XX:DisableIntrinsic=_base64_encodeBlock,_base64_decodeBlock
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/12/20 19:37:42 INFO Master: Started daemon with process name: 523@vm
+26/12/20 19:37:42 INFO SignalUtils: Registering signal handler for TERM
+26/12/20 19:37:42 INFO SignalUtils: Registering signal handler for HUP
+26/12/20 19:37:42 INFO SignalUtils: Registering signal handler for INT
+26/12/20 19:37:42 WARN Utils: Your hostname, vm resolves to a loopback address: 127.0.0.1; using 192.0.2.2 instead (on interface eth0)
+26/12/20 19:37:42 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+26/12/20 19:37:43 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/20 19:37:44 INFO SecurityManager: Changing view acls to: root
+26/12/20 19:37:44 INFO SecurityManager: Changing modify acls to: root
+26/12/20 19:37:44 INFO SecurityManager: Changing view acls groups to: 
+26/12/20 19:37:44 INFO SecurityManager: Changing modify acls groups to: 
+26/12/20 19:37:44 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/12/20 19:37:44 INFO Utils: Successfully started service 'sparkMaster' on port 7077.
+26/12/20 19:37:44 INFO Master: Starting Spark master at spark://127.0.0.1:7077
+26/12/20 19:37:44 INFO Master: Running Spark version 3.5.3
+26/12/20 19:37:44 INFO JettyUtils: Start Jetty 0.0.0.0:8080 for MasterUI
+26/12/20 19:37:45 INFO Utils: Successfully started service 'MasterUI' on port 8080.
+26/12/20 19:37:45 INFO MasterWebUI: Bound MasterWebUI to 0.0.0.0, and started at http://192.0.2.2:8080
+26/12/20 19:37:45 INFO Master: I have been elected leader! New state: ALIVE
+26/12/20 19:37:46 INFO Master: Registering worker 192.0.2.2:7078 with 1 cores, 2.0 GiB RAM
+26/12/20 19:38:43 INFO Master: Registering app ids-scalability
+26/12/20 19:38:43 INFO Master: Registered app ids-scalability with ID app-20261220193843-0000
+26/12/20 19:38:43 INFO Master: Start scheduling for app app-20261220193843-0000 with rpId: 0
+26/12/20 19:38:43 INFO Master: Launching executor app-20261220193843-0000/0 on worker worker-20261220193745-192.0.2.2-7078
+26/12/20 19:38:44 INFO Master: Start scheduling for app app-20261220193843-0000 with rpId: 0
+26/12/20 19:45:19 INFO Master: Received unregister request from application app-20261220193843-0000
+26/12/20 19:45:19 INFO Master: Removing app app-20261220193843-0000
+26/12/20 19:45:19 INFO Master: 127.0.0.1:53964 got disassociated, removing it.
+26/12/20 19:45:19 INFO Master: 192.0.2.2:34945 got disassociated, removing it.
+26/12/20 19:45:19 WARN Master: Got status update for unknown executor app-20261220193843-0000/0
+26/12/20 19:45:52 INFO Master: Registering worker 192.0.2.2:7079 with 1 cores, 2.0 GiB RAM
+26/12/20 19:46:45 INFO Master: Registering app ids-scalability
+26/12/20 19:46:45 INFO Master: Registered app ids-scalability with ID app-20261220194645-0001
+26/12/20 19:46:45 INFO Master: Start scheduling for app app-20261220194645-0001 with rpId: 0
+26/12/20 19:46:45 INFO Master: Launching executor app-20261220194645-0001/0 on worker worker-20261220194552-192.0.2.2-7079
+26/12/20 19:46:45 INFO Master: Launching executor app-20261220194645-0001/1 on worker worker-20261220193745-192.0.2.2-7078
+26/12/20 19:46:45 INFO Master: Start scheduling for app app-20261220194645-0001 with rpId: 0
+26/12/20 19:46:45 INFO Master: Start scheduling for app app-20261220194645-0001 with rpId: 0
+26/12/20 19:52:12 INFO Master: Received unregister request from application app-20261220194645-0001
+26/12/20 19:52:12 INFO Master: Removing app app-20261220194645-0001
+26/12/20 19:52:12 INFO Master: 127.0.0.1:48084 got disassociated, removing it.
+26/12/20 19:52:12 INFO Master: 192.0.2.2:45983 got disassociated, removing it.
+26/12/20 19:52:12 WARN Master: Got status update for unknown executor app-20261220194645-0001/0
+26/12/20 19:52:12 WARN Master: Got status update for unknown executor app-20261220194645-0001/1
+26/12/20 19:52:50 ERROR Master: RECEIVED SIGNAL TERM

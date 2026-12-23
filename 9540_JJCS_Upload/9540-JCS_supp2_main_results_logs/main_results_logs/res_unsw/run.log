@@ -1,0 +1,59 @@
+2026-12-17 11:26:50,657 INFO args: {'dataset': 'unsw-nb15', 'data': '/tmp/claude-0/-home-claude/a32beb8d-82ef-5a37-aec3-c511c6622fe5/scratchpad/unsw_data/*.csv', 'out': '/tmp/claude-0/-home-claude/a32beb8d-82ef-5a37-aec3-c511c6622fe5/scratchpad/res_unsw', 'max_rows': None, 'seeds': 10, 'ablation_seeds': 3, 'loco_seeds': 2, 'trees': 200, 'depth': 20, 'ae_epochs': 100, 'latent': 32, 'entropy_k': 0, 'pca_var': 0.95, 'norm': 'minmax', 'no_baselines': False, 'skip': []}
+2026-12-17 11:26:50,659 INFO hardware: {'platform': 'Linux-6.18.44-fc-v2771-x86_64-with-glibc2.39', 'python': '3.13.18', 'cpu_count': 2, 'ram_gb': 7.8, 'processor': 'x86_64'}
+2026-12-17 11:26:50,659 INFO versions: numpy=2.5.3 pandas=3.0.5 sklearn=1.9.1
+2026-12-17 11:26:52,151 INFO [unsw-nb15] raw=257673 after_cleaning=257673 after_dedup=257673 used=257673 attack_fraction=0.6391 n_features=43
+2026-12-17 11:26:52,252 INFO [unsw-nb15] category counts: {'analysis': np.int64(2677), 'backdoor': np.int64(2329), 'dos': np.int64(16353), 'exploits': np.int64(44525), 'fuzzers': np.int64(24246), 'generic': np.int64(58871), 'normal': np.int64(93000), 'reconnaissance': np.int64(13987), 'shellcode': np.int64(1511), 'worms': np.int64(174)}
+2026-12-17 11:26:52,501 INFO seed 0 sizes train/val/test = 180371/38651/38651 test_attack_frac=0.6391
+2026-12-17 11:28:27,761 INFO seed 1 sizes train/val/test = 180371/38651/38651 test_attack_frac=0.6391
+2026-12-17 11:30:27,917 INFO seed 2 sizes train/val/test = 180371/38651/38651 test_attack_frac=0.6391
+2026-12-17 11:32:42,611 INFO seed 3 sizes train/val/test = 180371/38651/38651 test_attack_frac=0.6391
+2026-12-17 11:34:39,558 INFO seed 4 sizes train/val/test = 180371/38651/38651 test_attack_frac=0.6391
+2026-12-17 11:36:34,987 INFO seed 5 sizes train/val/test = 180371/38651/38651 test_attack_frac=0.6391
+2026-12-17 11:38:32,298 INFO seed 6 sizes train/val/test = 180371/38651/38651 test_attack_frac=0.6391
+2026-12-17 11:40:04,470 INFO seed 7 sizes train/val/test = 180371/38651/38651 test_attack_frac=0.6391
+2026-12-17 11:41:47,403 INFO seed 8 sizes train/val/test = 180371/38651/38651 test_attack_frac=0.6391
+2026-12-17 11:43:47,850 INFO seed 9 sizes train/val/test = 180371/38651/38651 test_attack_frac=0.6391
+2026-12-17 11:46:04,458 INFO NOTE: Wilcoxon with <6 seeds cannot reach p<0.05; use >=10.
+2026-12-17 11:46:04,705 INFO ablation seed=0 cfg=none (scaled features only)
+2026-12-17 11:47:07,440 INFO ablation seed=0 cfg=+entropy only
+2026-12-17 11:48:00,751 INFO ablation seed=0 cfg=+profiling only
+2026-12-17 11:49:26,839 INFO ablation seed=0 cfg=+PCA only
+2026-12-17 11:51:01,448 INFO ablation seed=0 cfg=entropy+profiling+PCA (full)
+2026-12-17 11:52:07,531 INFO ablation seed=0 cfg=full - entropy
+2026-12-17 11:53:47,572 INFO ablation seed=0 cfg=full - profiling
+2026-12-17 11:54:59,797 INFO ablation seed=0 cfg=full - PCA
+2026-12-17 11:55:45,439 INFO ablation seed=1 cfg=none (scaled features only)
+2026-12-17 11:56:45,760 INFO ablation seed=1 cfg=+entropy only
+2026-12-17 11:57:27,291 INFO ablation seed=1 cfg=+profiling only
+2026-12-17 11:58:34,054 INFO ablation seed=1 cfg=+PCA only
+2026-12-17 12:00:15,969 INFO ablation seed=1 cfg=entropy+profiling+PCA (full)
+2026-12-17 12:01:22,229 INFO ablation seed=1 cfg=full - entropy
+2026-12-17 12:02:58,595 INFO ablation seed=1 cfg=full - profiling
+2026-12-17 12:04:13,743 INFO ablation seed=1 cfg=full - PCA
+2026-12-17 12:05:27,066 INFO ablation seed=2 cfg=none (scaled features only)
+2026-12-17 12:06:24,229 INFO ablation seed=2 cfg=+entropy only
+2026-12-17 12:07:28,227 INFO ablation seed=2 cfg=+profiling only
+2026-12-17 12:08:43,577 INFO ablation seed=2 cfg=+PCA only
+2026-12-17 12:10:19,126 INFO ablation seed=2 cfg=entropy+profiling+PCA (full)
+2026-12-17 12:11:26,775 INFO ablation seed=2 cfg=full - entropy
+2026-12-17 12:13:06,692 INFO ablation seed=2 cfg=full - profiling
+2026-12-17 12:14:24,975 INFO ablation seed=2 cfg=full - PCA
+2026-12-17 12:15:49,586 INFO LOCO seed=0 held-out=analysis
+2026-12-17 12:16:54,135 INFO LOCO seed=0 held-out=backdoor
+2026-12-17 12:17:56,434 INFO LOCO seed=0 held-out=dos
+2026-12-17 12:18:58,620 INFO LOCO seed=0 held-out=exploits
+2026-12-17 12:19:55,566 INFO LOCO seed=0 held-out=fuzzers
+2026-12-17 12:21:00,207 INFO LOCO seed=0 held-out=generic
+2026-12-17 12:21:49,800 INFO LOCO seed=0 held-out=reconnaissance
+2026-12-17 12:22:49,529 INFO LOCO seed=0 held-out=shellcode
+2026-12-17 12:23:53,289 INFO LOCO seed=0 held-out=worms
+2026-12-17 12:24:58,369 INFO LOCO seed=1 held-out=analysis
+2026-12-17 12:26:04,909 INFO LOCO seed=1 held-out=backdoor
+2026-12-17 12:27:11,928 INFO LOCO seed=1 held-out=dos
+2026-12-17 12:28:17,647 INFO LOCO seed=1 held-out=exploits
+2026-12-17 12:29:15,447 INFO LOCO seed=1 held-out=fuzzers
+2026-12-17 12:30:15,222 INFO LOCO seed=1 held-out=generic
+2026-12-17 12:31:06,956 INFO LOCO seed=1 held-out=reconnaissance
+2026-12-17 12:32:11,193 INFO LOCO seed=1 held-out=shellcode
+2026-12-17 12:33:16,741 INFO LOCO seed=1 held-out=worms
+2026-12-17 12:34:23,377 INFO done -> /tmp/claude-0/-home-claude/a32beb8d-82ef-5a37-aec3-c511c6622fe5/scratchpad/res_unsw

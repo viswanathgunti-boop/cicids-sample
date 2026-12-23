@@ -1,0 +1,17 @@
+2026-12-20 13:41:29,113 INFO args: {'dataset': 'unsw-nb15', 'data': '/tmp/claude-0/-home-claude/a32beb8d-82ef-5a37-aec3-c511c6622fe5/scratchpad/unsw_data/*.csv', 'out': '/tmp/claude-0/-home-claude/a32beb8d-82ef-5a37-aec3-c511c6622fe5/scratchpad/res_unsw_nopca', 'max_rows': None, 'seeds': 10, 'ablation_seeds': 5, 'loco_seeds': 3, 'trees': 200, 'depth': 20, 'ae_epochs': 100, 'latent': 32, 'entropy_k': 0, 'pca_var': 0.0, 'norm': 'minmax', 'no_baselines': False, 'skip': ['ablation', 'loco']}
+2026-12-20 13:41:29,116 INFO hardware: {'platform': 'Linux-6.18.44-fc-v3140-x86_64-with-glibc2.39', 'python': '3.13.18', 'cpu_count': 2, 'ram_gb': 7.8, 'processor': 'x86_64'}
+2026-12-20 13:41:29,116 INFO versions: numpy=2.5.3 pandas=3.0.5 sklearn=1.9.1
+2026-12-20 13:41:30,643 INFO [unsw-nb15] raw=257673 after_cleaning=257673 after_dedup=257673 used=257673 attack_fraction=0.6391 n_features=43
+2026-12-20 13:41:30,770 INFO [unsw-nb15] category counts: {'analysis': np.int64(2677), 'backdoor': np.int64(2329), 'dos': np.int64(16353), 'exploits': np.int64(44525), 'fuzzers': np.int64(24246), 'generic': np.int64(58871), 'normal': np.int64(93000), 'reconnaissance': np.int64(13987), 'shellcode': np.int64(1511), 'worms': np.int64(174)}
+2026-12-20 13:41:31,075 INFO seed 0 sizes train/val/test = 180371/38651/38651 test_attack_frac=0.6391
+2026-12-20 13:42:54,902 INFO seed 1 sizes train/val/test = 180371/38651/38651 test_attack_frac=0.6391
+2026-12-20 13:45:16,013 INFO seed 2 sizes train/val/test = 180371/38651/38651 test_attack_frac=0.6391
+2026-12-20 13:47:13,325 INFO seed 3 sizes train/val/test = 180371/38651/38651 test_attack_frac=0.6391
+2026-12-20 13:49:50,658 INFO seed 4 sizes train/val/test = 180371/38651/38651 test_attack_frac=0.6391
+2026-12-20 13:52:41,883 INFO seed 5 sizes train/val/test = 180371/38651/38651 test_attack_frac=0.6391
+2026-12-20 13:55:27,556 INFO seed 6 sizes train/val/test = 180371/38651/38651 test_attack_frac=0.6391
+2026-12-20 13:58:01,005 INFO seed 7 sizes train/val/test = 180371/38651/38651 test_attack_frac=0.6391
+2026-12-20 13:59:49,621 INFO seed 8 sizes train/val/test = 180371/38651/38651 test_attack_frac=0.6391
+2026-12-20 14:01:45,751 INFO seed 9 sizes train/val/test = 180371/38651/38651 test_attack_frac=0.6391
+2026-12-20 14:03:19,041 INFO NOTE: Wilcoxon with <6 seeds cannot reach p<0.05; use >=10.
+2026-12-20 14:03:19,041 INFO done -> /tmp/claude-0/-home-claude/a32beb8d-82ef-5a37-aec3-c511c6622fe5/scratchpad/res_unsw_nopca

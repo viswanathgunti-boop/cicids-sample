@@ -1,0 +1,21 @@
+{
+  "dataset": "unsw-nb15",
+  "data": "/tmp/claude-0/-home-claude/a32beb8d-82ef-5a37-aec3-c511c6622fe5/scratchpad/unsw_data/*.csv",
+  "out": "/tmp/claude-0/-home-claude/a32beb8d-82ef-5a37-aec3-c511c6622fe5/scratchpad/res_unsw_nopca",
+  "max_rows": null,
+  "seeds": 10,
+  "ablation_seeds": 5,
+  "loco_seeds": 3,
+  "trees": 200,
+  "depth": 20,
+  "ae_epochs": 100,
+  "latent": 32,
+  "entropy_k": 0,
+  "pca_var": 0.0,
+  "norm": "minmax",
+  "no_baselines": false,
+  "skip": [
+    "ablation",
+    "loco"
+  ]
+}

@@ -1,0 +1,17 @@
+2026-12-20 05:14:08,148 INFO args: {'dataset': 'cicids2017', 'data': '/tmp/claude-0/-home-claude/a32beb8d-82ef-5a37-aec3-c511c6622fe5/scratchpad/cic_repo4/repo/cicids_sample.csv', 'out': '/tmp/claude-0/-home-claude/a32beb8d-82ef-5a37-aec3-c511c6622fe5/scratchpad/res_cic_nopca', 'max_rows': None, 'seeds': 10, 'ablation_seeds': 5, 'loco_seeds': 3, 'trees': 200, 'depth': 20, 'ae_epochs': 100, 'latent': 32, 'entropy_k': 0, 'pca_var': 0.0, 'norm': 'minmax', 'no_baselines': False, 'skip': ['ablation', 'loco']}
+2026-12-20 05:14:08,153 INFO hardware: {'platform': 'Linux-6.18.44-fc-v3140-x86_64-with-glibc2.39', 'python': '3.13.18', 'cpu_count': 2, 'ram_gb': 7.8, 'processor': 'x86_64'}
+2026-12-20 05:14:08,153 INFO versions: numpy=2.5.3 pandas=3.0.5 sklearn=1.9.1
+2026-12-20 05:14:08,940 INFO [cicids2017] raw=55988 after_cleaning=55941 after_dedup=51670 used=51670 attack_fraction=0.6208 n_features=70
+2026-12-20 05:14:08,961 INFO [cicids2017] category counts: {'benign': np.int64(19591), 'bot': np.int64(1948), 'ddos': np.int64(3983), 'dos goldeneye': np.int64(4037), 'dos hulk': np.int64(3146), 'dos slowhttptest': np.int64(3791), 'dos slowloris': np.int64(3766), 'ftp patator': np.int64(3134), 'heartbleed': np.int64(11), 'infiltration': np.int64(36), 'portscan': np.int64(3860), 'ssh patator': np.int64(2224), 'web attack brute force': np.int64(1470), 'web attack sql injection': np.int64(21), 'web attack xss': np.int64(652)}
+2026-12-20 05:14:09,019 INFO seed 0 sizes train/val/test = 36169/7750/7751 test_attack_frac=0.6208
+2026-12-20 05:15:10,993 INFO seed 1 sizes train/val/test = 36169/7750/7751 test_attack_frac=0.6208
+2026-12-20 05:16:20,478 INFO seed 2 sizes train/val/test = 36169/7750/7751 test_attack_frac=0.6208
+2026-12-20 05:18:08,044 INFO seed 3 sizes train/val/test = 36169/7750/7751 test_attack_frac=0.6208
+2026-12-20 05:19:32,363 INFO seed 4 sizes train/val/test = 36169/7750/7751 test_attack_frac=0.6208
+2026-12-20 05:20:29,411 INFO seed 5 sizes train/val/test = 36169/7750/7751 test_attack_frac=0.6208
+2026-12-20 05:24:35,556 INFO seed 6 sizes train/val/test = 36169/7750/7751 test_attack_frac=0.6208
+2026-12-20 05:25:25,199 INFO seed 7 sizes train/val/test = 36169/7750/7751 test_attack_frac=0.6208
+2026-12-20 05:30:30,231 INFO seed 8 sizes train/val/test = 36169/7750/7751 test_attack_frac=0.6208
+2026-12-20 05:31:05,564 INFO seed 9 sizes train/val/test = 36169/7750/7751 test_attack_frac=0.6208
+2026-12-20 05:31:47,477 INFO NOTE: Wilcoxon with <6 seeds cannot reach p<0.05; use >=10.
+2026-12-20 05:31:47,479 INFO done -> /tmp/claude-0/-home-claude/a32beb8d-82ef-5a37-aec3-c511c6622fe5/scratchpad/res_cic_nopca
